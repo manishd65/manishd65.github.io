@@ -267,7 +267,11 @@
     .rcard p {
       font-size: 0.9rem;
       color: var(--text-dim);
-      margin: 0;
+      margin: 0 0 12px;
+    }
+
+    .rcard p:last-child {
+      margin-bottom: 0;
     }
 
     /* PUBLICATIONS */
@@ -594,13 +598,12 @@
       <p>
         I am a PhD candidate in the Vibro-Acoustics (FRITA)
         Laboratory at the Indian Institute of Science,
-        Bengaluru, working under the supervision of
-        Prof. Venkata R. Sonti. My research focuses on
-        weakly nonlinear acoustic wave propagation in
-        rigid and flexible waveguides under mean flow,
-        using analytical perturbation methods,
-        frequency-domain numerical schemes,
-        and finite element modelling.
+        Bengaluru, under the supervision of Prof. Venkata R. Sonti.
+        My research focuses on nonlinear acoustic wave propagation
+        and sound-structure interaction in rigid and flexible
+        waveguides carrying a fluid with mean flow. I use analytical
+        perturbation methods and numerical modelling to study
+        modal interactions, harmonic generation and resonance.
       </p>
 
     </section>
@@ -650,7 +653,7 @@
 
         <div class="school">
           Biju Patnaik University of Technology, Odisha ·
-          CGPA 8.77/10 
+          CGPA 8.77/10
         </div>
       </div>
 
@@ -664,100 +667,57 @@
       <h2>Research</h2>
 
       <p class="section-intro">
-        My doctoral work addresses nonlinear acoustic
-        wave propagation and sound-structure interaction
-        in rigid and flexible waveguides carrying a mean
-        flow, combining analytical perturbation methods
-        with frequency-domain and finite-element-based
-        numerical approaches.
+        My doctoral research examines nonlinear wave propagation in
+        waveguides with mean flow, from acoustic modal interactions
+        in rigid ducts to coupled sound-structure motion in flexible ducts.
       </p>
 
       <div class="research-tags">
-        <span class="research-tag">Vibrations</span>
-        <span class="research-tag">Acoustics</span>
-        <span class="research-tag">
-          Nonlinear Wave Propagation
-        </span>
-        <span class="research-tag">
-          Sound-Structure Interaction
-        </span>
+        <span class="research-tag">Nonlinear Acoustics</span>
         <span class="research-tag">Vibro-acoustics</span>
+        <span class="research-tag">Wave Propagation</span>
+        <span class="research-tag">Sound-Structure Interaction</span>
+        <span class="research-tag">Modal Interactions</span>
       </div>
 
       <div class="research-grid">
 
-        <!-- RIGID RECTANGULAR WAVEGUIDE -->
+        <!-- RIGID RECTANGULAR AND CYLINDRICAL WAVEGUIDES -->
 
         <div class="rcard">
-          <h3>Rigid Rectangular Waveguide</h3>
-
+          <h3>Rigid Waveguides</h3>
           <p>
-            Developed analytical second order solutions
-            for weakly nonlinear acoustic propagation in
-            rigid rectangular waveguides with uniform
-            mean flow. The work examines self-modal and
-            cross-modal interactions, second harmonic
-            generation, resonant and non-resonant modal
-            coupling, multimodal nonlinear propagation,
-            harmonic energy transfer, and progressive
-            waveform distortion leading to acoustic
-            shock formation.
+            I study weakly nonlinear acoustic propagation in rigid
+            rectangular and axisymmetric cylindrical waveguides carrying
+            a uniform mean flow. Analytical second order solutions are
+            used to investigate second harmonic generation, self-modal
+            and cross-modal interactions, resonance, spatial beats,
+            and the influence of mean flow on modal propagation.
           </p>
-        </div>
-
-        <!-- RIGID CYLINDRICAL WAVEGUIDE -->
-
-        <div class="rcard">
-          <h3>Rigid Cylindrical Waveguide</h3>
-
           <p>
-            Developed analytical and numerical
-            formulations for weakly nonlinear acoustic
-            propagation in rigid cylindrical waveguides
-            containing a fluid with uniform mean flow.
-            The work investigates nonlinear modal
-            coupling, second harmonic generation,
-            resonant and non-resonant interactions,
-            spatial beats, and the influence of mean
-            flow on multimodal wave propagation.
+            I also developed a frequency-domain numerical scheme (FDNS)
+            to analyse multimodal harmonic generation, energy transfer,
+            and progressive waveform distortion leading toward
+            acoustic shock formation.
           </p>
         </div>
 
         <!-- FLEXIBLE WAVEGUIDES -->
 
         <div class="rcard">
-          <h3>
-            Flexible Rectangular and Cylindrical Waveguides
-          </h3>
-
+          <h3>Flexible Waveguides</h3>
           <p>
-            Studying nonlinear acoustic propagation and
-            sound-structure interaction in flexible
-            waveguides carrying a fluid with mean flow.
-            Work on two-dimensional flexible rectangular
-            guides couples the acoustic field and structural
-            motion to investigate multimodal propagation,
-            resonance and nonlinear modal interactions;
-            extension to flexible cylindrical guides is ongoing.
+            I investigate nonlinear sound-structure interaction in
+            waveguides containing a fluid with mean flow. In the
+            two-dimensional model, the acoustic field is coupled to
+            the bending and geometrically nonlinear motion of a
+            flexible wall. The work examines coupled wave propagation,
+            modal interactions, second harmonic generation, and resonance.
           </p>
-        </div>
-
-        <!-- FDNS -->
-
-        <div class="rcard">
-          <h3>
-            Frequency-Domain Numerical Scheme (FDNS)
-          </h3>
-
           <p>
-            Developed a frequency-domain numerical
-            framework for nonlinear multimodal acoustic
-            propagation with mean flow. The scheme
-            captures harmonic generation, modal energy
-            transfer, resonant and non-resonant
-            interactions, progressive waveform
-            distortion, and nonlinear cascades leading
-            toward acoustic shock formation.
+            Analytical perturbation solutions and frequency-domain
+            numerical formulations are used to study the coupled response.
+            Extension to flexible cylindrical waveguides is ongoing.
           </p>
         </div>
 
@@ -854,8 +814,8 @@
           </span>
 
           <div class="title">
-            Nonlinear Sound-Structure Interaction in a
-            2D Flexible Waveguide with Uniform Mean Flow
+            Nonlinear sound-structure interaction in a
+            2D flexible waveguide with uniform mean flow
           </div>
 
           <div class="venue">
@@ -880,85 +840,70 @@
 
       <ul class="pub-list">
 
+        <!-- INTER-NOISE 2026 -->
+
+        <li class="pub">
+          <span class="status status-published">
+            Published — INTER-NOISE 2026
+          </span>
+
+          <div class="title">
+            <a href="https://doi.org/10.3397/IN_2026_0537"
+               target="_blank" rel="noopener noreferrer">
+              Weakly nonlinear multimodal wave propagation in a
+              two-dimensional flexible waveguide carrying a fluid
+              with mean flow
+            </a>
+          </div>
+
+          <div class="venue">
+            INTER-NOISE and NOISE-CON Congress and Conference Proceedings,
+            pp. 3313–3324 (2026)
+          </div>
+
+          <div class="pub-details">
+            <strong>Authors:</strong> Manish Dwivedi and V. R. Sonti<br>
+            <strong>Conference:</strong> Adelaide, Australia, 9–12 August 2026<br>
+            <strong>Publication date:</strong> 11 November 2026<br>
+            <strong>Paper ID:</strong> IN_2026_537<br>
+            <strong>DOI:</strong>
+            <a class="doi-link" href="https://doi.org/10.3397/IN_2026_0537"
+               target="_blank" rel="noopener noreferrer">
+              10.3397/IN_2026_0537
+            </a>
+          </div>
+        </li>
+
         <!-- ASME IMECE INDIA 2026 -->
 
         <li class="pub">
-
           <span class="status status-presented">
             Presented — ASME IMECE India 2026
           </span>
 
           <div class="title">
-            A Frequency-Domain Analysis of the Nonlinear
-            Acoustic Wave Propagation in a Two-Dimensional
-            Rigid-Walled Waveguide with a Uniform Mean Flow
+            A frequency-domain analysis of the nonlinear acoustic wave
+            propagation in a two-dimensional rigid-walled waveguide
+            with a uniform mean flow
           </div>
 
           <div class="venue">
-            ASME International Mechanical Engineering
-            Congress and Exposition India,
-            Chennai, India, 3–5 September 2026
+            ASME International Mechanical Engineering Congress and
+            Exposition India, Chennai, India, 3–5 September 2026
           </div>
 
           <div class="pub-details">
-            <strong>Authors:</strong>
-            Manish Dwivedi and V. R. Sonti
-            <br>
-            <strong>Paper No.:</strong>
-            IMECE-India2026-189574
-            <br>
+            <strong>Authors:</strong> Manish Dwivedi and V. R. Sonti<br>
+            <strong>Paper No.:</strong> IMECE-India2026-189574<br>
             <strong>Conference:</strong>
             <a class="doi-link" href="https://imece.asme-india.org/2026/"
-               target="_blank" rel="noopener noreferrer">
-              IMECE India 2026
-            </a>
+               target="_blank" rel="noopener noreferrer">IMECE India 2026</a>
           </div>
 
           <div class="forthcoming">
             Presented; archival proceedings citation and DOI
             to be added when available.
           </div>
-
-        </li>
-
-        <!-- INTER-NOISE 2026 -->
-
-        <li class="pub">
-
-          <span class="status status-presented">
-            Presented — INTER-NOISE 2026
-          </span>
-
-          <div class="title">
-            Weakly Nonlinear Multimodal Wave Propagation
-            in a Two-Dimensional Flexible Waveguide
-            Carrying a Fluid with Mean Flow
-          </div>
-
-          <div class="venue">
-            International Congress and Exposition on
-            Noise Control Engineering,
-            Adelaide, Australia, 9–12 August 2026
-          </div>
-
-          <div class="pub-details">
-            <strong>Authors:</strong>
-            Manish Dwivedi and V. R. Sonti
-            <br>
-            <strong>Submission ID:</strong> 537
-            <br>
-            <strong>Conference:</strong>
-            <a class="doi-link" href="https://internoise2026.org/"
-               target="_blank" rel="noopener noreferrer">
-              INTER-NOISE 2026
-            </a>
-          </div>
-
-          <div class="forthcoming">
-            Presented; proceedings citation and DOI
-            to be added when available.
-          </div>
-
         </li>
 
         <!-- ICVAM 2026 -->
@@ -984,7 +929,8 @@
 
           <div class="pub-details">
             <strong>Authors:</strong>
-            Manish Dwivedi and V. R. Sonti
+            Manish Dwivedi and V. R. Sonti<br>
+            <strong>Paper No.:</strong> 14
           </div>
 
         </li>
@@ -998,8 +944,11 @@
           </span>
 
           <div class="title">
-            Nonlinear Acoustical Wave Interactions in a
-            Rigid Cylindrical Waveguide with Mean Flow
+            <a href="https://doi.org/10.3397/IN_2025_1075726"
+               target="_blank" rel="noopener noreferrer">
+              Nonlinear acoustical wave interactions in a
+              rigid cylindrical waveguide with mean flow
+            </a>
           </div>
 
           <div class="venue">
@@ -1021,6 +970,34 @@
             </a>
           </div>
 
+        </li>
+
+        <!-- NSA 2024 (PRESENTATION; JOURNAL VERSION LISTED ABOVE) -->
+
+        <li class="pub">
+          <span class="status status-presented">
+            Presented — NSA 2024
+          </span>
+
+          <div class="title">
+            Nonlinear sound-structure interaction in a 2D flexible
+            waveguide with uniform mean flow
+          </div>
+
+          <div class="venue">
+            51st National Symposium on Acoustics,
+            Visakhapatnam, India, 27–28 September 2024
+          </div>
+
+          <div class="pub-details">
+            <strong>Authors:</strong> Manish Dwivedi and V. R. Sonti
+          </div>
+
+          <div class="forthcoming">
+            Subsequently published in the Journal of the Acoustical
+            Society of India (JASI), Vol. 52, No. 1, pp. 33–41 (2025);
+            also listed under Journal Articles above.
+          </div>
         </li>
 
       </ul>
@@ -1222,7 +1199,7 @@
       &copy; 2026 Manish Dwivedi.
       Vibro-Acoustics (FRITA) Laboratory,
       Indian Institute of Science, Bengaluru.
-      <span class="publication-note">Last updated: 19 November 2026.</span>
+      <span class="publication-note">Last updated: 26 November 2026.</span>
     </footer>
 
   </main>
